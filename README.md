@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37010192/README.md)
 # Card Battle Game | Object-Oriented Programming in C++14
 
 **Advanced Programming · Ben-Gurion University of the Negev · Course assignment**
