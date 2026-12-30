@@ -1,0 +1,21 @@
+# CLion
+.idea/
+
+# CMake build directories
+cmake-build-*/
+build/
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Operating system files
+.DS_Store
+Thumbs.db
