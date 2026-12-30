@@ -1,16 +1,18 @@
-cmake_minimum_required(VERSION 4.0)
+cmake_minimum_required(VERSION 3.28)
+
 project(HW5REDO)
 
 set(CMAKE_CXX_STANDARD 14)
 
-add_executable(HW5REDO main.cpp
+add_executable(HW5REDO
+        main.cpp
         Game.cpp
-        Cardset.cpp
+        CardSet.cpp
         Deck.cpp
         Hand.cpp
         Card.cpp
         Card.h
-        Cardset.h
+        CardSet.h
         Deck.h
         Hand.h
         Game.h
@@ -29,4 +31,5 @@ add_executable(HW5REDO main.cpp
         Ghost.cpp
         Ghost.h
         Dragon.cpp
-        Dragon.h)
+        Dragon.h
+)
